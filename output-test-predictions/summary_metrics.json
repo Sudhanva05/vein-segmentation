@@ -1,0 +1,146 @@
+[
+  {
+    "image": "Nitrogen_18",
+    "total_vein_pixels": 25281,
+    "skeleton_length": 2157,
+    "avg_vein_width": 11.72,
+    "num_vein_segments": 13,
+    "vein_density": 0.0964
+  },
+  {
+    "image": "Nitrogen_62",
+    "total_vein_pixels": 32642,
+    "skeleton_length": 2804,
+    "avg_vein_width": 11.64,
+    "num_vein_segments": 11,
+    "vein_density": 0.1245
+  },
+  {
+    "image": "Nitrogen_90",
+    "total_vein_pixels": 25859,
+    "skeleton_length": 2137,
+    "avg_vein_width": 12.1,
+    "num_vein_segments": 9,
+    "vein_density": 0.0986
+  },
+  {
+    "image": "Phosphorus_55",
+    "total_vein_pixels": 31009,
+    "skeleton_length": 2756,
+    "avg_vein_width": 11.25,
+    "num_vein_segments": 2,
+    "vein_density": 0.1183
+  },
+  {
+    "image": "Phosphorus_9",
+    "total_vein_pixels": 36357,
+    "skeleton_length": 3219,
+    "avg_vein_width": 11.29,
+    "num_vein_segments": 3,
+    "vein_density": 0.1387
+  },
+  {
+    "image": "Phosphorus_90",
+    "total_vein_pixels": 42092,
+    "skeleton_length": 4016,
+    "avg_vein_width": 10.48,
+    "num_vein_segments": 4,
+    "vein_density": 0.1606
+  },
+  {
+    "image": "Potassium_182",
+    "total_vein_pixels": 24567,
+    "skeleton_length": 2259,
+    "avg_vein_width": 10.88,
+    "num_vein_segments": 22,
+    "vein_density": 0.0937
+  },
+  {
+    "image": "Potassium_28",
+    "total_vein_pixels": 22658,
+    "skeleton_length": 1903,
+    "avg_vein_width": 11.91,
+    "num_vein_segments": 11,
+    "vein_density": 0.0864
+  },
+  {
+    "image": "Potassium_35",
+    "total_vein_pixels": 20691,
+    "skeleton_length": 1752,
+    "avg_vein_width": 11.81,
+    "num_vein_segments": 14,
+    "vein_density": 0.0789
+  },
+  {
+    "image": "Sulphur_116",
+    "total_vein_pixels": 27652,
+    "skeleton_length": 2365,
+    "avg_vein_width": 11.69,
+    "num_vein_segments": 24,
+    "vein_density": 0.1055
+  },
+  {
+    "image": "Sulphur_20",
+    "total_vein_pixels": 33403,
+    "skeleton_length": 2691,
+    "avg_vein_width": 12.41,
+    "num_vein_segments": 4,
+    "vein_density": 0.1274
+  },
+  {
+    "image": "Sulphur_75",
+    "total_vein_pixels": 33824,
+    "skeleton_length": 3057,
+    "avg_vein_width": 11.06,
+    "num_vein_segments": 13,
+    "vein_density": 0.129
+  },
+  {
+    "image": "Zinc_1",
+    "total_vein_pixels": 28840,
+    "skeleton_length": 2245,
+    "avg_vein_width": 12.85,
+    "num_vein_segments": 6,
+    "vein_density": 0.11
+  },
+  {
+    "image": "Zinc_63",
+    "total_vein_pixels": 34167,
+    "skeleton_length": 2870,
+    "avg_vein_width": 11.9,
+    "num_vein_segments": 7,
+    "vein_density": 0.1303
+  },
+  {
+    "image": "Zinc_97",
+    "total_vein_pixels": 37511,
+    "skeleton_length": 3323,
+    "avg_vein_width": 11.29,
+    "num_vein_segments": 5,
+    "vein_density": 0.1431
+  },
+  {
+    "image": "healthy_32",
+    "total_vein_pixels": 36375,
+    "skeleton_length": 3321,
+    "avg_vein_width": 10.95,
+    "num_vein_segments": 13,
+    "vein_density": 0.1388
+  },
+  {
+    "image": "healthy_37",
+    "total_vein_pixels": 36154,
+    "skeleton_length": 3151,
+    "avg_vein_width": 11.47,
+    "num_vein_segments": 18,
+    "vein_density": 0.1379
+  },
+  {
+    "image": "healthy_39",
+    "total_vein_pixels": 36190,
+    "skeleton_length": 3178,
+    "avg_vein_width": 11.39,
+    "num_vein_segments": 8,
+    "vein_density": 0.1381
+  }
+]
